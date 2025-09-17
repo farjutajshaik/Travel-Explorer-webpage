@@ -1,0 +1,246 @@
+<html>
+<head>
+<title> Travelling</title>
+<style>
+body{
+margin:0;
+}
+.icon-area {
+  display: flex;             
+  align-items: center;      
+  gap: 10px;                 
+}
+
+.icon-area img {
+  width: 40px;             
+  height: 40px;
+margin:7px;
+}
+.icon_name {
+  font-size: 30px;
+  font-weight: bold;
+  color: #222;
+text-shadow:3px 5px 6px blue;
+}
+.icon_name:hover{
+color:blue;
+transition: background 0.3s;
+background-color:orange;
+border-radius:10px;
+text-decoration:underline;
+
+}
+.header{
+height:50px;
+display:flex;
+justify-content:space-between;
+}
+.icon-area{
+transition-duration:1s;
+
+}
+.nav-links {
+display: flex;
+gap: 20px;
+font-size:25px;
+align-items: center;
+}
+.nav-links a {
+color: black;
+text-decoration: none;
+padding: 8px 12px;
+transition: background 0.3s;
+}
+
+.logo:hover{
+color:blue;
+}
+.nav-links a:hover{
+background-color:orange;
+border-radius:20px;
+text-decoration:underline;
+}
+
+.main-content{
+background-image:url('https://img.freepik.com/premium-vector/travel-vector-banner-template-with-luggage-airplane-blue-background-with-world-map_921770-9.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+border-radius:10px;
+  height: 500px; 
+  color: black;
+  padding: 60px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+text-shadow:3px 5px 6px blue;
+}
+.services{
+display:flex;
+width:100%;
+margin-top:20px;
+justify-content:space-evenly;
+}
+.services-heading{
+text-align:center;
+text-shadow:4px 3px 6px blue;
+}
+.card1,.card2,.card3,.img-card1,.img-card2,.img-card3{
+max-width:300px;
+border:1px solid black;
+text-align:center;
+border-radius:5px;
+border-collapse:collapse;
+}
+.about-us{
+padding-top:40px;
+display:flex;
+gap:70px;
+background-color:#66ccff;
+justify-content:center;
+border-radius:20px;
+max-width:1500px;
+margin:40px auto;
+
+}
+.side-img{
+max-width:400px;
+boder-radius:50px;
+}
+.side-txt{
+max-width:500px;
+text-align:justify;
+}
+.g1,.g2,.g3,.g4,.g5,.g6{
+cursor:pointer;
+border:1px solid black;
+text-align:center;
+border-radius:5px;
+object-fit:cover;
+
+transition-duration:1s;
+
+}
+.g1:hover,.g2:hover,.g3:hover,.g4:hover,.g5:hover,.g6:hover{
+transform:scale(1.1);
+}
+.img{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:10px;
+width:100%;
+
+}
+.img img{
+width:100%;
+margin-top:60px;
+height:300px;
+object-fit:cover;
+border-radius:10px;
+border:2px solid black;
+display:block;
+}
+.gallery-text {
+position:absolute;
+width:100%;
+text-align:center;
+font-size:30px;
+text-shadow:4px 3px 6px blue;
+}
+.footer{
+padding:10px;
+display:flex;
+text-align:center;
+color:black;
+background-color:#66ccff;
+justify-content:space-evenly;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="header">
+<div class="icon-area">
+<img src="C:\Users\Admin\Downloads\destination.png" width:40px;height:40px;">
+<span class="icon_name"><b>Travel</b></span>
+</div>
+<div class="menu-area">
+<ul>
+<header>
+<nav class="nav-bar">
+<div class="nav-links">
+<a href=new trav.html></a>
+<a href="#">Home</a>
+<a href="#">About Us</a>
+<a href="login.html">Login</a>
+<a href="services.html">Services</a>
+</div>
+</nav>
+</header>
+
+</ul>
+</div>
+</div>
+<div class="content">
+<div class="main-content">
+<h2 class="main-heading">Travel with no Limits</h2>
+<p>Travelling broadens one's horizons, and fosters tolerance and understanding<br> of diverse cultures. On the positive side of travelling<br> is that it allows one to break free<br> from their routine, and travel and stimulates<br> creativity and problem-solving skills.</p> 
+</div>
+<h1 class="services-heading">Our Services</h2>
+<div class="services">
+<div class="card1">
+<img src="https://c0.wallpaperflare.com/preview/979/961/156/adventure-travel-hiking-mountain-thumbnail.jpg" class="img-card1">
+<p>Travel with all Freeness</p>
+</div>
+<div class="card2">
+<img src="https://thumbs.dreamstime.com/b/young-woman-travel-agent-tour-agency-sitting-landline-phone-call-browsing-laptop-smiling-young-female-travel-agent-consultant-108117182.jpg" class="img-card2">
+<p>We will give 24/7 support,always with you.</p>
+</div>
+<div class="card3">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReJvMyLzuWbkwTuh7NB_deC8X0sUqwrQdALA&s" class="img-card3">
+<p>Travel with afforadable prices,Budget friendly</p>
+</div>
+</div>
+<div class="about-us">
+<img src="https://cdn.wallpapersafari.com/55/83/rwaN1U.jpg"class="side-img">
+<div class="side-txt">
+<h1>About Us</h1>
+<p><b>Services Offered::</b><br>Booking Flights and Hotels:
+Travel agencies can book flights and hotels for individual travelers or groups, often offering competitive pricing and deals. 
+Organizing Tours and Packages:
+They can design and package tours that include transportation, accommodation, and activities, tailored to specific interests or destinations. 
+Assisting with Visas and Insurance:
+Some agencies offer assistance with visa applications and can also help travelers purchase travel insurance. 
+Providing Travel Information:
+Agencies can provide valuable information about destinations, including attractions, cultural experiences, and local customs.Travel agencies can provide outdoor recreation, arranging logistics for luggage and medical items delivery for travellers upon request, public transport timetables, car rentals, and bureau de change services. Travel agencies can also serve as general sales agents for airlines that do not have offices in a specific region. A travel agency's main function is to act as an agent, selling travel products and services on behalf of a supplier. They are also called Travel Advisors. They do not keep inventory in-hand unless they have pre-booked hotel rooms or cabins on a cruise ship for a group travel event such as a wedding, honeymoon, or other group event.</p> 
+</div>
+</div>
+<div class="gallery">
+<h2 class="gallery-text">Our Gallery</h2>
+<div class="img">
+<img src="https://assets.bucketlistly.blog/sites/5adf778b6eabcc00190b75b1/content_entry5adf77af6eabcc00190b75b6/6075185986d092000b192d0a/files/best-free-travel-images-main-image-hd-op.webp" class="g1">
+<img src="https://images.unsplash.com/photo-1707343848552-893e05dba6ac?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDF8MHxzZWFyY2h8OHx8dHJhdmVsfGVufDB8fDB8fHww" class="g2">
+<img src="https://w0.peakpx.com/wallpaper/366/366/HD-wallpaper-love-travel-heart-clouds-landmarks-travel-concept.jpg" class="g3">
+<img src="https://images.unsplash.com/photo-1539635278303-d4002c07eae3?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MzJ8fHRyYXZlbHxlbnwwfHwwfHx8MA%3D%3D" class="g4">
+<img src="https://static.vecteezy.com/system/resources/thumbnails/037/248/582/small_2x/ai-generated-travelling-to-thailand-advertisment-background-with-copy-space-free-photo.jpg" class="g5">
+<img src="https://media.istockphoto.com/id/1638299318/photo/back-view-of-a-woman-walking-towards-the-plane-ready-to-board-and-begin-her-vacation.jpg?s=612x612&w=0&k=20&c=toDGfG-cqp4CC_ia3SNeSoXq8s405wKgSh4IKilFIag=" class="g6"></div>
+</div>
+<div class="footer">
+<div class="address">
+Gateway of India,<br> <br>
+Apollo Bandar,Colaba,<br><br>
+Mumbai,Maharashtra 400001,<br><br>
+India.
+</div>
+<div class="contact">
+<p>travelagencies@gmail.com</p>
+<p> +919876543210</p>
+<p>@2025</p>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>
